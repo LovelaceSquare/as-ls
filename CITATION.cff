@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using this metadata."
+type: software
+title: "Asymmetric Least Squares Baseline correction"
+version: "1.0"
+date-released: 2026-03-28
+authors:
+  - family-names: "Gómez-Sánchez"
+    given-names: "Adrián"
+repository-code: "https://github.com/LovelaceSquare/as-ls"
+url: "https://lovelacesquare.org/the-square/codes/asymmetric-least-squares-baseline-correction"
+license: MIT
+keywords:
+  - chemometrics
+  - matlab
+  - preprocessing
+  - asymmetric-least-squares
+  - asls
+  - baseline-correction
+  - penalized-least-squares
+  - iteratively-reweighted-least-squares
